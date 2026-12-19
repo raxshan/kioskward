@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A tablet with a padlock. 108dp adaptive icon canvas; the art sits in the middle 66dp. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,30h32a4,4 0,0 1,4 4v40a4,4 0,0 1,-4 4h-32a4,4 0,0 1,-4 -4v-40a4,4 0,0 1,4 -4z" />
+    <path
+        android:fillColor="#1F4E79"
+        android:pathData="M39,35h30v34h-30z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47,52v-4a7,7 0,0 1,14 0v4h-3v-4a4,4 0,0 0,-8 0v4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,52h18a1,1 0,0 1,1 1v10a1,1 0,0 1,-1 1h-18a1,1 0,0 1,-1 -1v-10a1,1 0,0 1,1 -1z" />
+</vector>

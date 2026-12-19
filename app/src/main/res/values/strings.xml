@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kioskward</string>
+    <string name="admin_description">Locks this device to one web page.</string>
+
+    <string name="settings_title">Kioskward settings</string>
+    <string name="setup_intro">Choose the page this device should show, and a PIN to get back to these settings.</string>
+    <string name="label_url">Web page address</string>
+    <string name="hint_url">https://example.com/dashboard</string>
+    <string name="label_pin">New PIN (4–12 digits)</string>
+    <string name="label_pin_unchanged">New PIN (leave blank to keep the current one)</string>
+    <string name="label_pin_confirm">Repeat the PIN</string>
+    <string name="label_keep_screen_on">Keep the screen on</string>
+    <string name="label_allow_rotation">Allow screen rotation</string>
+    <string name="action_save_start">Save and start kiosk</string>
+    <string name="action_wifi">Wi-Fi settings</string>
+    <string name="action_android_settings">Android settings</string>
+    <string name="action_exit_kiosk">Exit kiosk until restart</string>
+    <string name="action_remove_owner">Remove device owner (to uninstall)</string>
+    <string name="section_device">Device</string>
+    <string name="section_danger">Leave kiosk</string>
+
+    <string name="status_owner">Device owner: yes. The device is fully locked.</string>
+    <string name="status_not_owner">Device owner: no. The kiosk falls back to screen pinning, which can be undone with Back + Overview. To lock the device fully, run on a computer:\n\nadb shell dpm set-device-owner io.github.raxshan.kioskward/.AdminReceiver</string>
+
+    <string name="error_url">Enter an address starting with https:// or http://</string>
+    <string name="error_pin_short">The PIN must be 4 to 12 digits.</string>
+    <string name="error_pin_mismatch">The two PINs don\'t match.</string>
+
+    <string name="pin_title">Enter PIN</string>
+    <string name="pin_wrong">Wrong PIN.</string>
+    <string name="pin_locked">Too many wrong PINs. Try again in %d seconds.</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="remove_owner_confirm_title">Remove device owner?</string>
+    <string name="remove_owner_confirm">The device will no longer be locked, and Kioskward can be uninstalled. To lock it again you need adb, or a factory reset.</string>
+    <string name="remove_owner_done">Device owner removed. You can now uninstall Kioskward from Android settings.</string>
+
+    <string name="offline_title">Can\'t reach the page</string>
+    <string name="offline_body">Check the Wi-Fi connection. Retrying automatically…</string>
+    <string name="action_retry">Retry now</string>
+</resources>
